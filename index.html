@@ -20,7 +20,7 @@
         header {
             background-color: #003b5c;
             color: white;
-            padding: 32px;
+            padding: 30px;
             text-align: center;
         }
 
@@ -49,6 +49,10 @@
 
         #inicio h2 {
             font-size: 28px;
+        }
+
+        .texto-justificado {
+               text-align: justify;
         }
     </style>
 </head>
@@ -108,26 +112,35 @@
 
         </section>
 
-        <section id="quienes-somos">
-            <h2>Quiénes Somos</h2>
+        <section id="quienes-somos" class="container py-5">
 
-            <article>
-                <p>
-                Soluciones y materiales eléctricos para tus proyectos e instalaciones, comerciales e industriales.
-                Nuestro propósito es ofrecer productos que permitan desarrollar proyectoseléctricos de manera segura
-                y eficiente. Contamos con una amplia gama de materiales como cables, interruptores, breakers, 
-                tomacorrientes, liuminarias y accesorios eléctricos.
-                Buscamos facilitar a nuestros clientes el acceso a productos que respondan a sus necesidades, 
-                brindando una atención cordial y orientación sobre los materiales disponibles. Nuestro emprendiemiento
-                está enfocado en contribuir al desarrollo de instalaciones eléctricos mediente soluciones prácticas y 
-                productos de calidad. En SolutionsFuture consideramos que la seguridad, la confianza y la innovación 
-                son aspectos importantes para ofrecer un buen servicio a nuestros clientes.
-                </p>
+            <h2 class="text-center mb-4">Quiénes Somos</h2>
 
-                <img src="imagenes/materiales-electricos.png"
-                     alt="Materiales eléctricos de SolutionsFuture"
-                     width="400">
-            </article>
+            <div class="row align-items-center">
+
+                <article class="col-md-6 texto-justificado">
+                    <p>
+                    Soluciones y materiales eléctricos para tus proyectos e instalaciones, comerciales e industriales.
+                    Nuestro propósito es ofrecer productos que permitan desarrollar proyectoseléctricos de manera segura
+                    y eficiente. Contamos con una amplia gama de materiales como cables, interruptores, breakers, 
+                    tomacorrientes, liuminarias y accesorios eléctricos.
+                    Buscamos facilitar a nuestros clientes el acceso a productos que respondan a sus necesidades, 
+                    brindando una atención cordial y orientación sobre los materiales disponibles. Nuestro emprendiemiento
+                    está enfocado en contribuir al desarrollo de instalaciones eléctricos mediente soluciones prácticas y 
+                    productos de calidad. En SolutionsFuture consideramos que la seguridad, la confianza y la innovación 
+                    son aspectos importantes para ofrecer un buen servicio a nuestros clientes.
+                    </p>
+                    
+                </article>
+
+                <div class="col-md-6 text-center">
+                    <img src="imagenes/materiales-electricos.png"
+                        alt="Materiales eléctricos de SolutionsFuture"
+                        class="img-fluid rounded">
+                </div>
+
+            </div>
+
         </section>
 
         <section id="productos">
