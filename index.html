@@ -54,6 +54,20 @@
         .texto-justificado {
                text-align: justify;
         }
+
+        @media (max-width: 576px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            header p {
+                font-size: 16px;
+            }
+
+            #inicio h2 {
+                font-size: 23px;
+            }
+        }
     </style>
 </head>
 
@@ -272,7 +286,7 @@
 
                         <div class="mb-3">
                             <label for="mensaje" class="form-label">Mensaje:</label>
-                            <textarea class="from-control" id="mensaje" rows="4"
+                            <textarea class="form-control" id="mensaje" rows="4"
                                 placeholder="Escribe tu mensaje"></textarea>
                         </div>
 
