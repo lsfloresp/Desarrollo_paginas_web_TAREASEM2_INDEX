@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #263746;
+}
+
+header {
+    background-color: #003b5c;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.navbar {
+    background-color: #082c42;
+}
+
+.nav-link:hover {
+        color: #24c6db;
+}
+
+#inicio {
+    background-color: #548eac;
+    color: white;
+}
+
+#inicio h2 {
+    font-size: 28px;
+}
+
+.texto-justificado {
+        text-align: justify;
+}
+
+@media (max-width: 576px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    #inicio h2 {
+        font-size: 23px;
+    }
+}
+
+.card {
+    border: 1px solid #d1d5db;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+#quienes-somos img {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    }
+
+#video iframe  {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+}
+
